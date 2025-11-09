@@ -1,0 +1,226 @@
+/* impostazioni di progetto */
+*{
+     font-family: "Buda", serif;
+}
+
+h1,h2,h3,h4,h5 , .h1,.h2,.h3,.h4{
+     font-family: "Cinzel Decorative", serif;
+}
+    /* colori aziendali */
+:root{
+    --onyx: rgb(53, 57, 53);
+    --violet: rgb(127, 0, 255);
+    --Shamrock: rgb(0, 255, 127);
+} 
+
+    /* classi colori aziendali */
+.tx-onyx{
+    color:var(--onyx)
+}
+
+.tx-violet{
+    color:var(--violet)
+}
+
+.tx-Shamrock{
+    color:var(--Shamrock)
+}
+
+    /* classi background aziendali */
+.bg-onyx{
+    background-color: var(--onyx);
+}
+
+.bg-violet{
+    background-color: var(--violet);
+}
+
+.bg-Shamrock{
+    background-color: var(--Shamrock);
+}
+
+.nav-custom{
+    height: 80px;
+    background-color:var(--onyx);
+    width: 100%;
+    position: fixed;
+    top: 0%;
+    z-index:999;
+}
+
+.img-logo{
+    height: 60px;
+    width: 60px;
+}
+
+.nav-link{
+    color:var(--violet);
+
+}
+
+.nav-link:hover{
+    color: var(--Shamrock);
+}
+
+i{
+    font-size: 25px;
+}
+
+
+.slide1{
+    height: 100vh;
+    width: 100%;
+    background: url(./media/slide/slide1.jpg);
+    background-position: center;
+    background-size:cover ;
+    background-repeat: no-repeat;
+  
+}
+.slide2{
+    height: 100vh;
+    width: 100%;
+    background: url(./media/slide/slide2.jpg);
+    background-position: center;
+    background-size:cover ;
+    background-repeat: no-repeat;
+  
+}
+.slide3{
+    height: 100vh;
+    width: 100%;
+    background: url(./media/slide/slide3.jpg);
+    background-position: center;
+    background-size:cover ;
+    background-repeat: no-repeat;
+  
+}
+
+header{
+    margin-top: 80px ;
+}
+
+.woman1{
+    height:90vh ;
+    background: linear-gradient( rgba(166, 105, 98,0.5), rgba(53, 57, 53,0.5) ), url(./media/woman\ section.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+ .row-custom{
+    height: 90vh;
+ }
+
+ .sectionIMG{
+    height: 420px;
+
+ }
+ 
+ .man1{
+    height:90vh ;
+    background: linear-gradient( rgba(166, 105, 98,0.5), rgba(53, 57, 53,0.5) ), url(./media/man\ section.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.imgprodact{
+    width: 100%;
+    height: 850px;
+}
+
+ .lavoraconnoi{
+    height: 90vh;
+    background: url(./media/lavora\ con\ noi.jpg);
+    background-position: center;
+    background-size:cover ;
+    background-repeat: no-repeat;
+
+ }
+
+ .btn-custom{
+    height: 50px;
+    width: 100px;
+    background-color: transparent;
+    color: var(--violet);
+    border: 2px solid var(--violet);
+ }
+ 
+.btn-custom{
+    background-color: var(--violet);
+    color: white;
+}
+
+.row-footer{
+    min-height: 60vh;
+
+}
+.btn-shopper{
+    height: 60px;
+    width: 280px;
+    background-color: var(--Shamrock);
+    color: white;
+    font-weight: bold;
+    font-size: 20px;
+    border-radius: 20px;
+
+}
+.btn-shopper:hover{
+    background-color: var(--violet);
+    color: white;
+}
+
+
+/* css di bootstrap video */
+.videosec {
+  position: relative;
+  background-color: black;
+  height: 75vh;
+  min-height: 25rem;
+  width: 100%;
+  overflow: hidden;
+}
+
+.videosec video {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  min-width: 100%;
+  min-height: 100%;
+  width: auto;
+  height: auto;
+  z-index: 0;
+  -ms-transform: translateX(-50%) translateY(-50%);
+  -moz-transform: translateX(-50%) translateY(-50%);
+  -webkit-transform: translateX(-50%) translateY(-50%);
+  transform: translateX(-50%) translateY(-50%);
+}
+
+.videosec .container {
+  position: relative;
+  z-index: 2;
+}
+
+.videosec .overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  background-color: black;
+  opacity: 0.5;
+  z-index: 1;
+}
+
+/* Media Query for devices withi coarse pointers and no hover functionality */
+
+/* This will use a fallback image instead of a video for devices that commonly do not support the HTML5 video element */
+
+@media (pointer: coarse) and (hover: none) {
+.videosec {
+    background: url('https://source.unsplash.com/XT5OInaElMw/1600x900') black no-repeat center center scroll;
+  }
+
+ .videosec video {
+    display: none;
+  }
+}
